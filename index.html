@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>FLAPPY BIRD</title>
+    <link rel="stylesheet" href="falppybirdcss.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="welcome-screen" class="overlay active">
+            <h1 class="game-title">FLAPPY BIRD</h1>
+            <div class="button-group">
+                <button id="main-play-button" class="btn-gold">PLAY</button>
+                <button id="skin-button" class="btn-gold">SKINS</button>
+            </div>
+            <p class="hint">Chạm để nhảy & nghe âm thanh!</p>
+        </div>
+
+        <div id="skin-screen" class="overlay">
+            <h2 class="section-title">CHỌN SKIN</h2>
+            <div class="skin-grid" id="skinGrid"></div>
+            <button id="back-button" class="btn-gold">BACK</button>
+        </div>
+
+        <div id="death-screen" class="overlay">
+            <h1 class="status">GÀ THẬT THẾ CŨNG THUA:)))</h1>
+            <p>Score: <span id="finalScore">0</span></p>
+            <button id="restart-button" class="btn-gold">THỬ LẠI</button>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+    <script src="flappybirdjava.js"></script>
+</body>
+</html>
